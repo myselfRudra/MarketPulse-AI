@@ -1,0 +1,21 @@
+date,product,category,quantity,unit_price,unit_cost
+2026-11-01,Notebook,Stationery,24,65,38
+2026-11-01,Ball Pen,Stationery,50,12,5
+2026-11-02,Water Bottle,Accessories,12,180,105
+2026-11-02,Notebook,Stationery,18,65,38
+2026-11-03,Backpack,Bags,7,950,620
+2026-11-03,Ball Pen,Stationery,42,12,5
+2026-11-04,Desk Organizer,Accessories,9,240,140
+2026-11-04,Notebook,Stationery,31,65,38
+2026-11-05,Backpack,Bags,5,950,620
+2026-11-05,Water Bottle,Accessories,16,180,105
+2026-11-06,Ball Pen,Stationery,65,12,5
+2026-11-06,Desk Organizer,Accessories,11,240,140
+2026-11-07,Notebook,Stationery,27,65,38
+2026-11-07,Backpack,Bags,4,950,620
+2026-11-08,Water Bottle,Accessories,13,180,105
+2026-11-08,Ball Pen,Stationery,58,12,5
+2026-11-09,Desk Organizer,Accessories,8,240,140
+2026-11-09,Notebook,Stationery,22,65,38
+2026-11-10,Backpack,Bags,6,950,620
+2026-11-10,Water Bottle,Accessories,19,180,105
